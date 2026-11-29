@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="220" viewBox="0 0 448 220" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="448" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0E1526"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="448" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#10B981" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 30) rotate(135) scale(180 120)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipCard">
+      <rect width="448" height="220" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .live-dot { animation: blink 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipCard)">
+    <rect width="448" height="220" rx="16" fill="url(#cardBg)"/>
+    <rect width="448" height="220" fill="url(#cornerGlow)"/>
+    <rect width="448" height="2" fill="url(#topBar)"/>
+    <rect x="0.5" y="0.5" width="447" height="219" rx="15.5" stroke="#1E293B"/>
+
+    <g opacity="0.12">
+      <circle cx="388" cy="86" r="32" stroke="#10B981" stroke-width="1.6" stroke-dasharray="5 5"/><circle cx="388" cy="86" r="16" stroke="#38BDF8" stroke-width="1.6"/>
+    </g>
+
+    <g transform="translate(22, 18)">
+      <rect width="34" height="34" rx="9" fill="#0F172A" stroke="#1E293B"/>
+      <rect x="8" y="13" width="18" height="13" rx="2.5" stroke="#10B981" stroke-width="1.8"/><path d="M12 13 V10.5 A5 5 0 0 1 22 10.5 V13" stroke="#38BDF8" stroke-width="1.8"/>
+    </g>
+
+    <g transform="translate(250, 22)">
+      <rect width="176" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+      <circle cx="12" cy="12" r="3" fill="#10B981" class="live-dot"/>
+      <text x="21" y="15.5" class="mono" font-size="9.4" font-weight="600" fill="#10B981">PRODUCTION E-COM · INTERN</text>
+    </g>
+
+    <text x="22" y="76" class="sans" font-size="19.5" font-weight="800" fill="#F8FAFC">Scrunch &amp; Create</text>
+    <text x="22" y="95" class="sans" font-size="12" font-weight="600" fill="#38BDF8">Full-Stack Serverless Commerce Platform</text>
+
+    <text x="22" y="118" class="sans" font-size="11.6" fill="#94A3B8">Engineered storefront, Python batch asset pipeline (1,000+ images)</text>
+    <text x="22" y="134" class="sans" font-size="11.6" fill="#94A3B8">and automated GitHub Actions CI/CD with sub-2s page loads.</text>
+
+    <rect x="22" y="146" width="404" height="25" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="22" y="146" width="3" height="25" rx="1.5" fill="#10B981"/>
+    <text x="33" y="162" class="mono" font-size="10.2" font-weight="600" fill="#E2E8F0">⚡ 200+ SKUs · 500+ Orders · 100% Uptime · $0 Infra</text>
+
+    <g transform="translate(22,183)"><rect width="48" height="20" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="10" cy="10.0" r="2.8" fill="#38BDF8"/><text x="17" y="13.4" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="500">React</text></g>
+  <g transform="translate(75,183)"><rect width="42" height="20" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="10" cy="10.0" r="2.8" fill="#A78BFA"/><text x="17" y="13.4" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="500">Vite</text></g>
+  <g transform="translate(122,183)"><rect width="54" height="20" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="10" cy="10.0" r="2.8" fill="#10B981"/><text x="17" y="13.4" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="500">Python</text></g>
+  <g transform="translate(181,183)"><rect width="99" height="20" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/><circle cx="10" cy="10.0" r="2.8" fill="#38BDF8"/><text x="17" y="13.4" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="500">GitHub Actions</text></g>
+
+    <text x="426" y="196.5" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#10B981">view repo ↗</text>
+  </g>
+</svg>
