@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="325" viewBox="0 0 920 325" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="920" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="55%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#10172A"/>
+    </linearGradient>
+    <linearGradient id="topStroke" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="52%" stop-color="#A78BFA" stop-opacity="0.9"/>
+      <stop offset="76%" stop-color="#F472B6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="175" y1="90" x2="495" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 55) rotate(35) scale(340 200)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 220) rotate(-25) scale(280 210)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.65"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect width="920" height="325" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace; }
+      @keyframes pulseRing {
+        0% { transform: scale(1); opacity: 0.75; }
+        75%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes corePulse {
+        0%, 100% { opacity: 0.55; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -28; }
+      }
+      .ring-pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s cubic-bezier(0,0,0.2,1) infinite; }
+      .core-pulse { transform-box: fill-box; transform-origin: center; animation: corePulse 3.2s ease-in-out infinite; }
+      .flow-line { stroke-dasharray: 4 10; animation: dashFlow 1.6s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="920" height="325" rx="18" fill="url(#bg)"/>
+    <rect width="920" height="325" fill="url(#dots)"/>
+    <rect width="920" height="325" fill="url(#glowLeft)"/>
+    <rect width="920" height="325" fill="url(#glowRight)"/>
+    <rect x="0" y="0" width="920" height="2" fill="url(#topStroke)"/>
+    <rect x="0.5" y="0.5" width="919" height="324" rx="17.5" stroke="#1E293B"/>
+
+    <!-- Top Chrome Bar -->
+    <g transform="translate(36, 22)">
+      <rect width="96" height="26" rx="7" fill="#0F172A" stroke="#1E293B"/>
+      <text x="12" y="17" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8">&lt;<tspan fill="#F8FAFC">danish</tspan><tspan fill="#38BDF8">AI</tspan>/&gt;</text>
+
+      <g transform="translate(108, 0)">
+        <rect width="272" height="26" rx="7" fill="#071B16" stroke="#065F46"/>
+        <circle cx="15" cy="13" r="4" fill="#10B981" class="ring-pulse"/>
+        <circle cx="15" cy="13" r="4" fill="#10B981"/>
+        <text x="27" y="16.5" class="mono" font-size="10" font-weight="600" fill="#6EE7B7">AVAILABLE FOR AI/ML &amp; FULL-STACK ROLES</text>
+      </g>
+
+      <g transform="translate(632, 0)">
+        <rect width="216" height="26" rx="7" fill="#0F172A" stroke="#1E293B"/>
+        <text x="108" y="16.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#94A3B8">IIIT DHARWAD  ·  B.TECH DS &amp; AI '26</text>
+      </g>
+    </g>
+
+    <!-- Left Content Column -->
+    <text x="38" y="84" class="mono" font-size="11" font-weight="600" letter-spacing="1.6" fill="#64748B">NOIDA, INDIA  ·  SHIPPING INTELLIGENT SYSTEMS</text>
+
+    <text x="36" y="124" class="sans" font-size="33" font-weight="800" fill="#F8FAFC">Mohammad <tspan fill="url(#nameGrad)">Danish Ansari</tspan></text>
+
+    <text x="38" y="153" class="sans" font-size="15.5" font-weight="600" fill="#38BDF8">AI / ML Engineer  ·  Data Scientist  ·  Full-Stack Builder</text>
+
+    <text x="38" y="185" class="sans" font-size="13.5" fill="#94A3B8">Turning notebooks into sub-second production systems — architecting</text>
+    <text x="38" y="205" class="sans" font-size="13.5" fill="#94A3B8">hybrid RAG pipelines, fast LLM dev tools, and containerized MLOps.</text>
+
+    <!-- 4 KPI Proof Chips -->
+    <g transform="translate(38, 238)">
+      <g transform="translate(0, 0)">
+        <rect width="120" height="54" rx="10" fill="#0D1322" stroke="#1E293B"/>
+        <rect x="0" y="10" width="3" height="34" rx="1.5" fill="#A78BFA"/>
+        <text x="14" y="25" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">&lt;150ms</text>
+        <text x="14" y="42" class="sans" font-size="11" fill="#94A3B8">Hybrid RAG</text>
+      </g>
+      <g transform="translate(130, 0)">
+        <rect width="120" height="54" rx="10" fill="#0D1322" stroke="#1E293B"/>
+        <rect x="0" y="10" width="3" height="34" rx="1.5" fill="#38BDF8"/>
+        <text x="14" y="25" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">10m → &lt;3s</text>
+        <text x="14" y="42" class="sans" font-size="11" fill="#94A3B8">Groq LLM Audit</text>
+      </g>
+      <g transform="translate(260, 0)">
+        <rect width="120" height="54" rx="10" fill="#0D1322" stroke="#1E293B"/>
+        <rect x="0" y="10" width="3" height="34" rx="1.5" fill="#10B981"/>
+        <text x="14" y="25" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">~98%</text>
+        <text x="14" y="42" class="sans" font-size="11" fill="#94A3B8">Model Size Cut</text>
+      </g>
+      <g transform="translate(390, 0)">
+        <rect width="120" height="54" rx="10" fill="#0D1322" stroke="#1E293B"/>
+        <rect x="0" y="10" width="3" height="34" rx="1.5" fill="#F472B6"/>
+        <text x="14" y="25" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">500+ Orders</text>
+        <text x="14" y="42" class="sans" font-size="11" fill="#94A3B8">$0 Serverless</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Animated Neural / MLOps Pipeline Card -->
+    <g transform="translate(572, 66)">
+      <rect width="312" height="226" rx="14" fill="#070A12" stroke="#1E293B"/>
+      <rect width="312" height="28" rx="14" fill="#0D1220"/>
+      <rect y="16" width="312" height="12" fill="#0D1220"/>
+      <line x1="0" y1="28" x2="312" y2="28" stroke="#1E293B"/>
+      <circle cx="16" cy="14" r="4" fill="#EF4444" opacity="0.85"/>
+      <circle cx="29" cy="14" r="4" fill="#F59E0B" opacity="0.85"/>
+      <circle cx="42" cy="14" r="4" fill="#10B981" opacity="0.85"/>
+      <text x="166" y="17.5" text-anchor="middle" class="mono" font-size="10.2" fill="#64748B">inference_pipeline.live</text>
+
+      <circle cx="156" cy="116" r="66" fill="url(#coreGlow)" class="core-pulse"/>
+
+      <!-- Curved Spline Paths -->
+      <path id="inTop" d="M 92 68 C 112 68, 110 106, 128 110" stroke="#38BDF8" stroke-width="1.4" opacity="0.45"/>
+      <path id="inMid" d="M 92 116 L 128 116" stroke="#A78BFA" stroke-width="1.4" opacity="0.45"/>
+      <path id="inBot" d="M 92 164 C 112 164, 110 126, 128 122" stroke="#F472B6" stroke-width="1.4" opacity="0.45"/>
+
+      <path id="outTop" d="M 184 110 C 202 106, 200 68, 220 68" stroke="#38BDF8" stroke-width="1.4" opacity="0.45"/>
+      <path id="outMid" d="M 184 116 L 220 116" stroke="#10B981" stroke-width="1.4" opacity="0.45"/>
+      <path id="outBot" d="M 184 122 C 202 126, 200 164, 220 164" stroke="#F472B6" stroke-width="1.4" opacity="0.45"/>
+
+      <!-- Flowing dashes -->
+      <path d="M 92 68 C 112 68, 110 106, 128 110" stroke="#38BDF8" stroke-width="1.6" class="flow-line"/>
+      <path d="M 92 116 L 128 116" stroke="#A78BFA" stroke-width="1.6" class="flow-line"/>
+      <path d="M 92 164 C 112 164, 110 126, 128 122" stroke="#F472B6" stroke-width="1.6" class="flow-line"/>
+      <path d="M 184 110 C 202 106, 200 68, 220 68" stroke="#38BDF8" stroke-width="1.6" class="flow-line"/>
+      <path d="M 184 116 L 220 116" stroke="#10B981" stroke-width="1.6" class="flow-line"/>
+      <path d="M 184 122 C 202 126, 200 164, 220 164" stroke="#F472B6" stroke-width="1.6" class="flow-line"/>
+
+      <!-- Moving Data Packets -->
+      <circle r="2.6" fill="#38BDF8"><animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#inTop"/></animateMotion></circle>
+      <circle r="2.6" fill="#A78BFA"><animateMotion dur="1.7s" repeatCount="indefinite" begin="0.4s"><mpath href="#inMid"/></animateMotion></circle>
+      <circle r="2.6" fill="#F472B6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="0.8s"><mpath href="#inBot"/></animateMotion></circle>
+      <circle r="2.6" fill="#38BDF8"><animateMotion dur="2.0s" repeatCount="indefinite" begin="0.2s"><mpath href="#outTop"/></animateMotion></circle>
+      <circle r="2.6" fill="#10B981"><animateMotion dur="1.8s" repeatCount="indefinite" begin="0.6s"><mpath href="#outMid"/></animateMotion></circle>
+      <circle r="2.6" fill="#F472B6"><animateMotion dur="2.2s" repeatCount="indefinite" begin="1.0s"><mpath href="#outBot"/></animateMotion></circle>
+
+      <!-- Left Input Nodes (width 82) -->
+      <g transform="translate(10, 52)">
+        <rect width="82" height="32" rx="7" fill="#0F172A" stroke="#1E3A5F"/>
+        <text x="41" y="14" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#38BDF8">VECTOR</text>
+        <text x="41" y="25" text-anchor="middle" class="sans" font-size="9" fill="#94A3B8">Embeddings</text>
+      </g>
+      <g transform="translate(10, 100)">
+        <rect width="82" height="32" rx="7" fill="#0F172A" stroke="#3B2F63"/>
+        <text x="41" y="14" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#A78BFA">GITHUB</text>
+        <text x="41" y="25" text-anchor="middle" class="sans" font-size="9" fill="#94A3B8">Repo Audit</text>
+      </g>
+      <g transform="translate(10, 148)">
+        <rect width="82" height="32" rx="7" fill="#0F172A" stroke="#5B2147"/>
+        <text x="41" y="14" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#F472B6">SIGNALS</text>
+        <text x="41" y="25" text-anchor="middle" class="sans" font-size="9" fill="#94A3B8">132 Features</text>
+      </g>
+
+      <!-- Center AI Core (width 56) -->
+      <g transform="translate(128, 78)">
+        <rect width="56" height="76" rx="12" fill="url(#coreGrad)" stroke="#6366F1" stroke-width="1.3"/>
+        <circle cx="28" cy="28" r="11" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+        <circle cx="28" cy="28" r="4.5" fill="#A78BFA"/>
+        <text x="28" y="53" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#F8FAFC">AI CORE</text>
+        <text x="28" y="66" text-anchor="middle" class="mono" font-size="8" fill="#94A3B8">RAG · ML</text>
+      </g>
+
+      <!-- Right Output Nodes (width 82) -->
+      <g transform="translate(220, 52)">
+        <rect width="82" height="32" rx="7" fill="#0F172A" stroke="#1E3A5F"/>
+        <text x="41" y="14" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#38BDF8">D3.JS</text>
+        <text x="41" y="25" text-anchor="middle" class="sans" font-size="9" fill="#94A3B8">Topic Graph</text>
+      </g>
+      <g transform="translate(220, 100)">
+        <rect width="82" height="32" rx="7" fill="#0F172A" stroke="#065F46"/>
+        <text x="41" y="14" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#10B981">GROQ LPU</text>
+        <text x="41" y="25" text-anchor="middle" class="sans" font-size="9" fill="#94A3B8">Role Fit</text>
+      </g>
+      <g transform="translate(220, 148)">
+        <rect width="82" height="32" rx="7" fill="#0F172A" stroke="#5B2147"/>
+        <text x="41" y="14" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#F472B6">5-MODEL</text>
+        <text x="41" y="25" text-anchor="middle" class="sans" font-size="9" fill="#94A3B8">Top-5 Dx</text>
+      </g>
+
+      <line x1="0" y1="194" x2="312" y2="194" stroke="#1E293B"/>
+      <circle cx="18" cy="210" r="3.5" fill="#10B981"/>
+      <text x="28" y="213.5" class="mono" font-size="9.5" fill="#6EE7B7">STATUS: ONLINE</text>
+      <text x="296" y="213.5" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">PROD · SUB-SEC</text>
+    </g>
+  </g>
+</svg>
