@@ -99,12 +99,12 @@
 ## Activity & Metrics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=danishansari-dev&show_icons=true&count_private=true&disable_animations=true&bg_color=0B0F19&title_color=38BDF8&icon_color=F472B6&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=danishansari-dev&disable_animations=true&background=0B0F19&border=1E293B&stroke=1E293B&ring=38BDF8&fire=F472B6&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=12" alt="GitHub Streak Stats" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=danishansari-dev&show_icons=true&count_private=true&disable_animations=true&bg_color=0B0F19&title_color=38BDF8&icon_color=F472B6&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=danishansari-dev&disable_animations=true&background=0B0F19&border=1E293B&stroke=1E293B&ring=38BDF8&fire=F472B6&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&border_radius=12" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danishansari-dev&layout=compact&langs_count=6&disable_animations=true&bg_color=0B0F19&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=danishansari-dev&layout=compact&langs_count=6&disable_animations=true&bg_color=0B0F19&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Top Languages" />
   <img width="49%" src="https://leetcard.jacoblin.cool/danishansari-dev?theme=dark&font=JetBrains%20Mono&border=0" alt="LeetCode Stats" />
 </p>
 
