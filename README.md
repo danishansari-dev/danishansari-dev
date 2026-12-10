@@ -26,8 +26,17 @@
 ## Featured Engineering
 
 <p align="center">
-  <a href="https://github.com/danishansari-dev/neural-read">
-    <img width="49%" src="./assets/project-neuralread.svg" alt="NeuralRead — Hybrid RAG & Knowledge Graph" />
+  <a href="https://github.com/danishansari-dev/tts-raj-shamani">
+    <img width="49%" src="./assets/project-tts-raj-shamani.svg" alt="Raj Shamani Neural TTS Studio — Multilingual LoRA Voice Cloning &amp; Narration Studio" />
+  </a>
+  <a href="https://github.com/danishansari-dev/Disease-Prediction-Based-On-Symptoms">
+    <img width="49%" src="./assets/project-disease-prediction.svg" alt="Disease Prediction System — 5-Model Consensus Diagnostics" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/danishansari-dev/scrunchcreate">
+    <img width="49%" src="./assets/project-scrunchcreate.svg" alt="Scrunch & Create — Serverless Full-Stack E-Commerce" />
   </a>
   <a href="https://github.com/danishansari-dev/ai-github-analyzer">
     <img width="49%" src="./assets/project-github-analyzer.svg" alt="AI GitHub Analyzer — Groq LPU Repo Auditor" />
@@ -35,39 +44,36 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/danishansari-dev/Disease-Prediction-Based-On-Symptoms">
-    <img width="49%" src="./assets/project-disease-prediction.svg" alt="Disease Prediction System — 5-Model Consensus Diagnostics" />
+  <a href="https://github.com/danishansari-dev/speedmint">
+    <img width="49%" src="./assets/project-speedmint.svg" alt="SpeedMint — Universal HTML5 Video Speed Controller" />
   </a>
-  <a href="https://github.com/danishansari-dev/scrunchcreate">
-    <img width="49%" src="./assets/project-scrunchcreate.svg" alt="Scrunch & Create — Serverless Full-Stack E-Commerce" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/danishansari-dev/tts-raj-shamani">
-    <img width="49%" src="./assets/project-tts-raj-shamani.svg" alt="Raj Shamani Neural TTS Studio — Multilingual LoRA Voice Cloning &amp; Narration Studio" />
+  <a href="https://github.com/danishansari-dev/glintread-auto-text-highlighter">
+    <img width="49%" src="./assets/project-glintread.svg" alt="GlintRead — Zero-Mutation Auto Text Highlighter" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://neural-read-dashboard.vercel.app">
-    <img src="https://custom-icon-badges.demolab.com/badge/Live-NeuralRead_%E2%86%97-0B0F19?style=flat-square&logo=openai&logoColor=A78BFA" alt="Launch NeuralRead Live" />
-  </a>
-  <a href="https://ai-github-analyzer.vercel.app">
-    <img src="https://img.shields.io/badge/Live-AI_GitHub_Analyzer_%E2%86%97-0B0F19?style=flat-square&logo=github&logoColor=38BDF8" alt="Launch AI GitHub Analyzer Live" />
-  </a>
   <a href="https://disease-prediction-app.streamlit.app">
     <img src="https://img.shields.io/badge/Live-Disease_Predictor_%E2%86%97-0B0F19?style=flat-square&logo=streamlit&logoColor=F472B6" alt="Launch Disease Predictor Live" />
   </a>
   <a href="https://scrunchcreate.com">
     <img src="https://img.shields.io/badge/Live-Scrunch_%26_Create_%E2%86%97-0B0F19?style=flat-square&logo=vercel&logoColor=10B981" alt="Visit Scrunch & Create" />
   </a>
+  <a href="https://ai-github-analyzer.vercel.app">
+    <img src="https://img.shields.io/badge/Live-AI_GitHub_Analyzer_%E2%86%97-0B0F19?style=flat-square&logo=github&logoColor=38BDF8" alt="Launch AI GitHub Analyzer Live" />
+  </a>
+  <a href="https://speedmint.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-SpeedMint_%E2%86%97-0B0F19?style=flat-square&logo=googlechrome&logoColor=FB7185" alt="Visit SpeedMint" />
+  </a>
+  <a href="https://glintread.vercel.app">
+    <img src="https://img.shields.io/badge/Live-GlintRead_%E2%86%97-0B0F19?style=flat-square&logo=typescript&logoColor=FBBF24" alt="Visit GlintRead" />
+  </a>
 </p>
 
 <details>
 <summary><strong>More Repositories &amp; Experiments</strong></summary>
 
-- [**Raj Shamani Neural TTS Studio**](https://github.com/danishansari-dev/tts-raj-shamani) — LoRA fine-tuned `openbmb/VoxCPM2` (2B) multilingual TTS (+20.4% ECAPA-TDNN similarity) with FastAPI &amp; React Studio
+- [**NeuralRead**](https://github.com/danishansari-dev/neural-read) ([Live Dashboard ↗](https://neural-read-dashboard.vercel.app)) — Hybrid RAG &amp; D3.js knowledge graph Chrome extension with OpenAI Embeddings &amp; Supabase `pgvector`
 - [**Healthcare Multi-Agent AI**](https://github.com/danishansari-dev/healthcare-multi-agent-ai) — Multi-agent medical workflow orchestration in Python
 - [**ShopStream E-Commerce Live Analytics Suite**](https://github.com/danishansari-dev/ShopStream-E-commerce-Live-Analytics-Suite) — Real-time commerce metrics and telemetry dashboard
 - [**Bone Fracture Binary Classification**](https://github.com/danishansari-dev/Bone-Fracture-Binary-Classification) — CNN-based X-ray fracture detection in PyTorch with data augmentation &amp; error analysis
