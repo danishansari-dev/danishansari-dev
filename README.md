@@ -44,6 +44,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/danishansari-dev/tts-raj-shamani">
+    <img width="49%" src="./assets/project-tts-raj-shamani.svg" alt="Raj Shamani Neural TTS Studio — Multilingual LoRA Voice Cloning &amp; Narration Studio" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://neural-read-dashboard.vercel.app">
     <img src="https://custom-icon-badges.demolab.com/badge/Live-NeuralRead_%E2%86%97-0B0F19?style=flat-square&logo=openai&logoColor=A78BFA" alt="Launch NeuralRead Live" />
   </a>
@@ -61,6 +67,7 @@
 <details>
 <summary><strong>More Repositories &amp; Experiments</strong></summary>
 
+- [**Raj Shamani Neural TTS Studio**](https://github.com/danishansari-dev/tts-raj-shamani) — LoRA fine-tuned `openbmb/VoxCPM2` (2B) multilingual TTS (+20.4% ECAPA-TDNN similarity) with FastAPI &amp; React Studio
 - [**Healthcare Multi-Agent AI**](https://github.com/danishansari-dev/healthcare-multi-agent-ai) — Multi-agent medical workflow orchestration in Python
 - [**ShopStream E-Commerce Live Analytics Suite**](https://github.com/danishansari-dev/ShopStream-E-commerce-Live-Analytics-Suite) — Real-time commerce metrics and telemetry dashboard
 - [**Bone Fracture Binary Classification**](https://github.com/danishansari-dev/Bone-Fracture-Binary-Classification) — CNN-based X-ray fracture detection in PyTorch with data augmentation &amp; error analysis
