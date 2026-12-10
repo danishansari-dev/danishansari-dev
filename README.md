@@ -73,6 +73,8 @@
 <details>
 <summary><strong>More Repositories &amp; Experiments</strong></summary>
 
+- [**Speech-to-Insights**](https://github.com/danishansari-dev/speech-to-insights) — Local-first multimodal audio-to-JSON ML pipeline pairing Silero VAD, `faster-whisper` (INT8), and schema-constrained `Qwen2.5-1.5B` + Outlines/Pydantic extraction
+- [**ForgeSight AI (Multimodal Intelligence Search)**](https://github.com/danishansari-dev/multimodal-intelligence-search) — Industrial multimodal search &amp; root-cause intelligence unifying 2D schematic PDFs, CAPA/NCR reports, video, and audio with FastAPI &amp; Qdrant
 - [**NeuralRead**](https://github.com/danishansari-dev/neural-read) ([Live Dashboard ↗](https://neural-read-dashboard.vercel.app)) — Hybrid RAG &amp; D3.js knowledge graph Chrome extension with OpenAI Embeddings &amp; Supabase `pgvector`
 - [**Healthcare Multi-Agent AI**](https://github.com/danishansari-dev/healthcare-multi-agent-ai) — Multi-agent medical workflow orchestration in Python
 - [**ShopStream E-Commerce Live Analytics Suite**](https://github.com/danishansari-dev/ShopStream-E-commerce-Live-Analytics-Suite) — Real-time commerce metrics and telemetry dashboard
